@@ -3,7 +3,7 @@
 - Github Flow 전략을 기반으로 dev 브랜치를 추가하여 사용한다.
 - branch명은 아래의 컨벤션대로 진행한다.
     
-    `**main` `dev-fe` `dev-be` `feature-{fe/be}-{#issue번호}` `hotfix-{fe/be}-{#issue번호}`**
+    **`main`** **`dev-fe`** **`dev-be`** **`feature-{fe/be}-{#issue번호}`** **`hotfix-{fe/be}-{#issue번호}`**
     
 
 ```mermaid
