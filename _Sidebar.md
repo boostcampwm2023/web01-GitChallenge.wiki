@@ -12,3 +12,4 @@
 ## 회고
 
 ## 멘토링
+1️⃣ [1주차 멘토링 일지](https://www.notion.so/boostcamp-wm/week1-b65052b7be454ecd82dda87daea5104d?pvs=4)
