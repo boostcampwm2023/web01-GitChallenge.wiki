@@ -10,7 +10,6 @@
 📆 [데일리 스크럼 캘린더](https://github.com/boostcampwm2023/web01-GitChallenge/wiki/%F0%9F%93%86-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EC%BA%98%EB%A6%B0%EB%8D%94)
 
 ## 회고
-🤎 [week1 회고](https://bow-snail-89d.notion.site/week1-a903085ec0a043c09a0eede6bebfeca3?pvs=4)
 
 ## 멘토링
 1️⃣ [1주차 멘토링 일지](https://www.notion.so/boostcamp-wm/week1-b65052b7be454ecd82dda87daea5104d?pvs=4)
