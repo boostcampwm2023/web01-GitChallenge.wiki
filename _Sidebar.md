@@ -11,8 +11,8 @@
 
 ## 회고
 🤎 [Week1 회고](https://github.com/boostcampwm2023/web01-GitChallenge/wiki/Week1-%ED%9A%8C%EA%B3%A0)  
-🤎 [Week2 회고](https://github.com/boostcampwm2023/web01-GitChallenge/wiki/Week2-%ED%9A%8C%EA%B3%A0)
-🤎 [Week3 회고](https://github.com/boostcampwm2023/web01-GitChallenge/wiki/Week3-%ED%9A%8C%EA%B3%A0)
+🤎 [Week2 회고](https://github.com/boostcampwm2023/web01-GitChallenge/wiki/Week2-%ED%9A%8C%EA%B3%A0)  
+🤎 [Week3 회고](https://github.com/boostcampwm2023/web01-GitChallenge/wiki/Week3-%ED%9A%8C%EA%B3%A0)  
 ## 멘토링
 1️⃣ [1주차 멘토링 일지](https://www.notion.so/boostcamp-wm/week1-b65052b7be454ecd82dda87daea5104d?pvs=4)  
 2️⃣ [2주차 멘토링 일지](https://boostcamp-wm.notion.site/week2-f673ae00e7694d7a99d012ef08632d6e)  
