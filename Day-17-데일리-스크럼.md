@@ -29,3 +29,4 @@
 
 ## 어제 한 개별 회의
 - 백엔드 회의 함! 
+https://www.notion.so/11-27-BE-cbdf045d61d745a5ad59826d73dd8a04
