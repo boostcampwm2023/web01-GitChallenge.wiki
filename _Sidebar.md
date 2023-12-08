@@ -19,3 +19,4 @@
 2️⃣ [2주차 멘토링 일지](https://boostcamp-wm.notion.site/week2-f673ae00e7694d7a99d012ef08632d6e)  
 3️⃣ [3주차 멘토링 일지](https://www.notion.so/boostcamp-wm/week3-311332fa29eb4ab6b560750fc4624a73)  
 4️⃣ [4주차 멘토링 일지](https://www.notion.so/boostcamp-wm/week4-2494153ddf9248abb1b9d2b4e95afad8)  
+5️⃣ [5주차 멘토링 일지](https://www.notion.so/boostcamp-wm/week5-0bc2bdd28e0b4bc8b79d78fe24500b04)
