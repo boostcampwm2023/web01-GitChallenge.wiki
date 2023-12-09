@@ -1,7 +1,6 @@
 # MergeMaster
 ## 팀 문화
 🤝 [Ground Rule](https://github.com/boostcampwm2023/web01-GitChallenge/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)  
-👏 [협업 전략](https://github.com/boostcampwm2023/web01-GitChallenge/wiki/%ED%98%91%EC%97%85)  
 🔒 [Convention](https://github.com/boostcampwm2023/web01-GitChallenge/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)  
 🌳 [Git Branch 전략](https://github.com/boostcampwm2023/web01-GitChallenge/wiki/Git-Branch-%EC%A0%84%EB%9E%B5)  
 💎 Issue Template  
@@ -13,7 +12,7 @@
 ❤️ [Week1 회고](https://github.com/boostcampwm2023/web01-GitChallenge/wiki/Week1-%ED%9A%8C%EA%B3%A0)  
 🧡 [Week2 회고](https://github.com/boostcampwm2023/web01-GitChallenge/wiki/Week2-%ED%9A%8C%EA%B3%A0)  
 💛 [Week3 회고](https://github.com/boostcampwm2023/web01-GitChallenge/wiki/Week3-%ED%9A%8C%EA%B3%A0)  
-💚 [Week4 회고](https://github.com/boostcampwm2023/web01-GitChallenge/wiki/Week4-%ED%9A%8C%EA%B3%A0)
+💚 [Week4 회고](https://github.com/boostcampwm2023/web01-GitChallenge/wiki/Week4-%ED%9A%8C%EA%B3%A0)  
 ## 멘토링
 1️⃣ [1주차 멘토링 일지](https://www.notion.so/boostcamp-wm/week1-b65052b7be454ecd82dda87daea5104d?pvs=4)  
 2️⃣ [2주차 멘토링 일지](https://boostcamp-wm.notion.site/week2-f673ae00e7694d7a99d012ef08632d6e)  
