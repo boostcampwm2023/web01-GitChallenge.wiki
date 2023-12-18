@@ -15,7 +15,7 @@
 🤎 [회고 템플릿](https://github.com/boostcampwm2023/web01-GitChallenge/wiki/%ED%9A%8C%EA%B3%A0-%ED%85%9C%ED%94%8C%EB%A6%BF)
 
 ## 멘토링
-1️⃣ [1주차 멘토링 일지](https://www.notion.so/boostcamp-wm/week1-b65052b7be454ecd82dda87daea5104d?pvs=4)  
+1️⃣ [1주차 멘토링 일지](https://bow-snail-89d.notion.site/week1-ed04f7f44c964698a086a824460a6eba?pvs=4)  
 2️⃣ [2주차 멘토링 일지](https://boostcamp-wm.notion.site/week2-f673ae00e7694d7a99d012ef08632d6e)  
 3️⃣ [3주차 멘토링 일지](https://www.notion.so/boostcamp-wm/week3-311332fa29eb4ab6b560750fc4624a73)  
 4️⃣ [4주차 멘토링 일지](https://www.notion.so/boostcamp-wm/week4-2494153ddf9248abb1b9d2b4e95afad8)  
