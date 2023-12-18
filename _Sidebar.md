@@ -16,10 +16,10 @@
 
 ## 멘토링
 1️⃣ [1주차 멘토링 일지](https://bow-snail-89d.notion.site/week1-ed04f7f44c964698a086a824460a6eba?pvs=4)  
-2️⃣ [2주차 멘토링 일지](https://boostcamp-wm.notion.site/week2-f673ae00e7694d7a99d012ef08632d6e)  
-3️⃣ [3주차 멘토링 일지](https://www.notion.so/boostcamp-wm/week3-311332fa29eb4ab6b560750fc4624a73)  
-4️⃣ [4주차 멘토링 일지](https://www.notion.so/boostcamp-wm/week4-2494153ddf9248abb1b9d2b4e95afad8)  
-5️⃣ [5주차 멘토링 일지](https://www.notion.so/boostcamp-wm/week5-0bc2bdd28e0b4bc8b79d78fe24500b04)
+2️⃣ [2주차 멘토링 일지](https://bow-snail-89d.notion.site/week2-174d79d167bb4a099fa28440dc6b5c3c?pvs=4)  
+3️⃣ [3주차 멘토링 일지](https://bow-snail-89d.notion.site/Week3-ced12308db54445b91f15d7648ce8d82?pvs=4)  
+4️⃣ [4주차 멘토링 일지](https://bow-snail-89d.notion.site/week4-bbc6f13ecb1942daa65c823078babfc6?pvs=4)  
+5️⃣ [5주차 멘토링 일지](https://bow-snail-89d.notion.site/week5-19d87f38552f446e95bb90d00f19804d?pvs=4)
 
 ## 발표
 1️⃣ [1주차 발표](https://bow-snail-89d.notion.site/1-b9b73fa7c6c74ac49f38e98625f26483?pvs=4)  
