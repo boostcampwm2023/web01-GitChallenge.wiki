@@ -12,6 +12,7 @@
 🧡 [Week2 회고](https://github.com/boostcampwm2023/web01-GitChallenge/wiki/Week2-%ED%9A%8C%EA%B3%A0)  
 💛 [Week3 회고](https://github.com/boostcampwm2023/web01-GitChallenge/wiki/Week3-%ED%9A%8C%EA%B3%A0)  
 💚 [Week4 회고](https://github.com/boostcampwm2023/web01-GitChallenge/wiki/Week4-%ED%9A%8C%EA%B3%A0)  
+💙 [Week5 회고](https://github.com/boostcampwm2023/web01-GitChallenge/wiki/Week5-%ED%9A%8C%EA%B3%A0)
 🤎 [회고 템플릿](https://github.com/boostcampwm2023/web01-GitChallenge/wiki/%ED%9A%8C%EA%B3%A0-%ED%85%9C%ED%94%8C%EB%A6%BF)
 
 ## 멘토링
